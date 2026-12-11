@@ -1,11 +1,11 @@
-# Linting & Health Check Protocol
+# 知識庫體檢流程（Linting）
 
-Run a structured audit across `wiki/` and `raw/`:
+對 `wiki/` 與 `raw/` 執行以下結構化檢查：
 
-1. **Index Sync**: Verify `_index.md` row counts match actual `.md` files.
-2. **Broken Dual-Links**: Check that every `[[slug]]` and `[Name](path)` resolves to an existing file.
-3. **Orphan Pages**: Identify `wiki/` pages with zero inbound links.
-4. **Missing Frontmatter**: Flag pages missing `title`, `summary`, `tags`, or `updated`.
-5. **Contradictions & Stale Claims**: Surface conflicting facts across pages or claims superseded by newer `raw/` sources.
+1. **索引同步檢查**：確認各層 `_index.md` 的列數與實際 `.md` 檔案數一致。
+2. **斷裂連結檢查**：檢查所有 `[[slug]]` 與 `[名稱](路徑)` 是否都指向存在的檔案。
+3. **孤島頁面檢查**：找出沒有任何其他頁面連入的 `wiki/` 孤島頁面。
+4. **Frontmatter 完整性**：標記缺少 `title`、`summary`、`tags` 或 `updated` 的頁面。
+5. **矛盾與過時內容**：找出跨頁面互相衝突的論點，或已被較新 `raw/` 資料推翻的舊結論。
 
-Report findings concisely, apply fixes upon user confirmation, and append `## [YYYY-MM-DD] lint | ...` to `log.md`.
+將檢查結果整理成簡潔清單，經用戶確認後套用修正，並於 `log.md` 追加 `## [YYYY-MM-DD] lint | ...`。

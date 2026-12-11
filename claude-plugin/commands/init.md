@@ -1,5 +1,5 @@
 ---
-description: Initialize a new LLM Wiki (runs the 5-question pre-setup interview first)
+description: 初始化新的 LLM Wiki（會先執行 5 題建庫前訪談）
 ---
 
-Use the `wiki-manager` skill to initialize a new LLM Wiki. Run **Phase 0: Pre-Setup Interview** first before creating any directories or files.
+請使用 `wiki-manager` 技能協助用戶初始化新的 LLM Wiki。在建立任何目錄或檔案前，務必先執行 **Phase 0：建庫前訪談**。

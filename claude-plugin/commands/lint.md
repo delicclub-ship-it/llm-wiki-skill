@@ -1,5 +1,5 @@
 ---
-description: Audit the wiki for broken links, orphans, stale claims, and index drift
+description: 執行知識庫體檢，檢查斷鏈、孤島頁面、過時內容與索引同步
 ---
 
-Use the `wiki-manager` skill to run a full lint pass on the active wiki following `references/linting.md` and log the result in `log.md`.
+請使用 `wiki-manager` 技能依 `references/linting.md` 對目前啟用的 Wiki 執行完整體檢，並將結果記錄於 `log.md`。

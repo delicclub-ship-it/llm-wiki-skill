@@ -2,14 +2,14 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "llm-wiki-skill",
   "version": "1.0.0",
-  "description": "Claude Code plugin and skill for building and maintaining persistent, LLM-compiled Markdown knowledge bases following the nvk/llm-wiki architecture.",
+  "description": "專為 Claude Code 設計的 LLM Wiki 外掛與技能包，參照 nvk/llm-wiki 架構建立並維護可持續累積的 Markdown 知識庫。",
   "owner": {
     "name": "delicclub-ship-it"
   },
   "plugins": [
     {
       "name": "wiki",
-      "description": "LLM-compiled knowledge base manager with pre-setup interview, Hub/local .wiki/ resolution, derived _index.md protocol, dual-linking, ingestion, querying, and linting.",
+      "description": "LLM 編譯式知識庫管家：支援建庫前訪談、Hub 與本地 .wiki/ 路徑解析、衍生索引 _index.md 協議、Obsidian 雙重連結、資料入庫、查詢與體檢。",
       "version": "1.0.0",
       "author": {
         "name": "delicclub-ship-it"

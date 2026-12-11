@@ -1,23 +1,23 @@
-# LLM Wiki Skill for Claude Code
+# LLM Wiki Skill（Claude Code 中文版）
 
-A Claude Code plugin and skill for building and maintaining persistent, LLM-compiled Markdown knowledge bases—structured after [nvk/llm-wiki](https://github.com/nvk/llm-wiki) and the [LLM Wiki](https://llm-wiki.net/) pattern.
+專為 **Claude Code** 設計的 **LLM Wiki** 外掛與技能包，參照 [nvk/llm-wiki](https://github.com/nvk/llm-wiki) 架構與 [LLM Wiki](https://llm-wiki.net/) 理念，讓 AI 代理幫你建立並持續維護結構化、可互連的 Markdown 知識庫（而非每次重新檢索的無狀態 RAG）。
 
-## Architecture
+## 專案架構
 
 ```text
 llm-wiki-skill/
 ├── .claude-plugin/
-│   └── marketplace.json            # Claude Code marketplace manifest
+│   └── marketplace.json            # Claude Code Marketplace 清單
 └── claude-plugin/
     ├── .claude-plugin/
-    │   └── plugin.json             # Plugin metadata
+    │   └── plugin.json             # Plugin 中繼資料
     ├── commands/
-    │   ├── init.md                 # /wiki:init (runs pre-setup interview)
-    │   ├── ingest.md               # /wiki:ingest
-    │   └── lint.md                 # /wiki:lint
+    │   ├── init.md                 # /wiki:init（先進行建庫前訪談）
+    │   ├── ingest.md               # /wiki:ingest（整理 raw/ 入庫）
+    │   └── lint.md                 # /wiki:lint（知識庫健康體檢）
     └── skills/
         └── wiki-manager/
-            ├── SKILL.md            # Core skill + Phase 0 Pre-Setup Interview
+            ├── SKILL.md            # 核心技能規範與建庫前訪談流程
             └── references/
                 ├── wiki-structure.md
                 ├── indexing.md
@@ -25,40 +25,42 @@ llm-wiki-skill/
                 └── linting.md
 ```
 
-## Key Features
+## 核心特色
 
-- **Phase 0 Pre-Setup Interview**: Asks 5 focused questions before creating files so your Hub (`HUB/topics/<name>/`) or local `.wiki/` layout, `schema.md`, and Obsidian conventions match your workflow.
-- **3-Layer Knowledge Base**: Keeps `raw/` immutable while the agent compiles `wiki/` and maintains derived `_index.md` + append-only `log.md`.
-- **Dual-Linking**: Uses `[[slug|Name]] ([Name](path))` so links work seamlessly in both Obsidian Graph View and Claude Code.
-- **Core Workflows**: `Ingest` (with contradiction flagging), `Query` (wiki-first with honest gaps), and `Lint` (index sync, broken links, orphans, stale claims).
+- **Phase 0 建庫前訪談**：建立目錄前先問 5 條關鍵問題，根據你的領域、Obsidian 習慣與工作流度身訂造 `schema.md` 與目錄結構。
+- **三層架構設計**：保持 `raw/` 原始資料不可變，由 AI 維護 `wiki/` 知識頁面，並同步更新衍生索引 `_index.md` 與時間日誌 `log.md`。
+- **Obsidian + Claude 雙重連結**：採用 `[[slug|名稱]] ([名稱](路徑))` 格式，同時支援 Obsidian 圖譜檢視與 Claude Code 直接導航。
+- **三大核心操作**：`Ingest`（入庫編譯並標註矛盾）、`Query`（優先查閱索引並誠實指出缺口）、`Lint`（檢查斷鏈、孤島頁面與過時內容）。
 
-## Installation
+## 安裝方式
 
-### Option 1: Claude Code Plugin Marketplace (Recommended)
+### 方式一：透過 Claude Code Plugin Marketplace（推薦）
 ```bash
 claude plugin marketplace add delicclub-ship-it/llm-wiki-skill
 claude plugin install wiki@llm-wiki-skill
 ```
 
-### Option 2: Manual Skill Install
+### 方式二：手動安裝技能
 ```bash
 git clone https://github.com/delicclub-ship-it/llm-wiki-skill.git
 mkdir -p ~/.claude/skills
 cp -r llm-wiki-skill/claude-plugin/skills/wiki-manager ~/.claude/skills/
 ```
 
-## Usage
+如果只想在單一專案內使用，將 `claude-plugin/skills/wiki-manager` 複製到該專案的 `.claude/skills/wiki-manager` 即可。
 
-In Claude Code:
-- `/wiki:init` or `"Help me set up a new LLM Wiki"` (starts the 5-question setup interview)
-- `/wiki:ingest <file-or-url>`
+## 使用方式
+
+在 Claude Code 中直接輸入：
+- `/wiki:init` 或 `「幫我建立一個新的 LLM Wiki」`（會先進行 5 題建庫前訪談）
+- `/wiki:ingest <檔案或網址>`
 - `/wiki:lint`
-- `"Query the wiki about <topic>"`
+- `「幫我查一下 Wiki 裡面關於 <主題> 的資料」`
 
-## Credits
+## 致謝
 
-Architecture and conventions inspired by [nvk/llm-wiki](https://github.com/nvk/llm-wiki) and Andrej Karpathy's LLM Wiki pattern.
+架構與核心設計參考自 [nvk/llm-wiki](https://github.com/nvk/llm-wiki) 與 Andrej Karpathy 的 LLM Wiki 概念。
 
-## License
+## 授權條款
 
 MIT

@@ -1,32 +1,32 @@
-# Wiki Directory Structure
+# Wiki 目錄結構規範
 
-## Hub (`HUB/`)
-Resolved from `~/.config/llm-wiki/config.json` (`hub_path`), falling back to `~/wiki/`.
+## Hub 總控目錄（`HUB/`）
+由 `~/.config/llm-wiki/config.json` 的 `hub_path` 欄位解析，若無設定則預設為 `~/wiki/`。
 
 ```text
 HUB/
-├── wikis.json          # Registry of topic sub-wikis
-├── _index.md           # Lists topic wikis with stats
-├── log.md              # Global activity log
+├── wikis.json          # 所有主題子知識庫的註冊清單
+├── _index.md           # 列出各主題知識庫與統計數據
+├── log.md              # 全域活動日誌
 └── topics/
-    └── <topic-slug>/   # Each topic is a self-contained wiki
+    └── <topic-slug>/   # 每個主題皆為獨立完整的知識庫
 ```
 
-## Topic Sub-Wiki (`HUB/topics/<topic-slug>/`) or Local (`.wiki/`)
+## 主題子知識庫（`HUB/topics/<topic-slug>/`）或本地（`.wiki/`）
 
 ```text
 <wiki-root>/
-├── _index.md           # Master derived index (stats, quick nav, recent changes)
-├── config.md           # Title, scope, conventions
-├── schema.md           # Topic-local vocabulary & page rules
-├── log.md              # Append-only chronological log
-├── inbox/              # Optional drop zone for unfiled items
-├── raw/                # Immutable source material
+├── _index.md           # 主衍生索引（統計、快速導航、近期異動）
+├── config.md           # 知識庫標題、範圍與基本設定
+├── schema.md           # 該主題專屬的詞彙表與頁面規範
+├── log.md              # 僅供追加的時間軸日誌
+├── inbox/              # 選用：待分類資料暫存區
+├── raw/                # 不可變的原始資料層
 │   ├── _index.md
 │   ├── articles/
 │   ├── papers/
-│   └── assets/         # Downloaded images/attachments
-└── wiki/               # LLM-compiled knowledge pages
+│   └── assets/         # 下載的圖片與附件
+└── wiki/               # 由 LLM 編譯維護的知識頁面層
     ├── _index.md
     ├── concepts/
     ├── entities/
