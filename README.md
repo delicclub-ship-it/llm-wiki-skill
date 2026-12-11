@@ -53,8 +53,13 @@ cp -r llm-wiki-skill/claude-plugin/skills/wiki-manager ~/.claude/skills/
 如果只想在單一專案內使用，將 `claude-plugin/skills/wiki-manager` 複製到該專案的 `.claude/skills/wiki-manager` 即可。
 
 ### 方式三：直接於 OpenBot 安裝（免設定）
-如果你使用 **OpenBot** 桌面端或自託管工作區，可直接從 Marketplace 安裝我們做好的 **LLM Wiki 助手**：
-- https://openbot.run/agents/Hyl8fA_6asmCB5RofNzB6A
+如果你使用 **OpenBot** 桌面端或自託管工作區，可直接點擊下方卡片前往 Marketplace 安裝我們做好的 **LLM Wiki 助手**：
+
+<a href="https://openbot.run/agents/Hyl8fA_6asmCB5RofNzB6A">
+  <img src="assets/openbot-llm-wiki-manager.jpg" alt="OpenBot LLM Wiki Manager" width="360" />
+</a>
+
+- 直接連結：https://openbot.run/agents/Hyl8fA_6asmCB5RofNzB6A
 
 ## 使用方式
 
