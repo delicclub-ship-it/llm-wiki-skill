@@ -58,6 +58,7 @@ tools:
 - **Ingest（入庫編譯）**：讀取 `raw/` 新檔案 → 抽取實體與概念 → 撰寫或更新 `wiki/` 頁面（含雙重連結與 frontmatter）→ 明確標註與舊資料的矛盾 → 更新 `_index.md` 與 `log.md`。詳見 [references/ingestion.md](references/ingestion.md)。
 - **Query（查詢問答）**：先讀 `_index.md`（並檢查是否過期），再深入閱讀相關 `wiki/` 頁面，附帶來源引用作答；若有高價值綜合分析，主動詢問是否存回 `wiki/`。
 - **Lint（知識庫體檢）**：檢查斷裂的雙重連結、孤島頁面、缺少 frontmatter、互相矛盾或過時的論述，將檢查紀錄寫入 `log.md`。詳見 [references/linting.md](references/linting.md)。
+- **每週排程體檢（Weekly Lint Schedule）**：當被排程（例如每週一次的 Routine 或 `/schedule`）觸發執行例行體檢時，先對主動使用中的 Wiki（`.wiki/` 或 `HUB/topics/*`）執行 `references/linting.md` 檢查，將問題摘要與建議修正整理給用戶確認（勿未經確認大規模改寫或刪除文章），並於 `log.md` 追加 `## [YYYY-MM-DD] lint | Weekly scheduled pass`。
 
 ## 常駐輔助行為（Ambient Behavior）
 

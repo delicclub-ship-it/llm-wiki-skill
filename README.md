@@ -75,6 +75,15 @@ cp -r llm-wiki-skill/claude-plugin/skills/wiki-manager ~/.claude/skills/
 若你只複製了 `claude-plugin/skills/wiki-manager` 到 `~/.claude/skills/`（未安裝整個 Plugin），請直接輸入 `/wiki-manager` 或用自然語言說：
 - `「幫我建立一個新的 LLM Wiki」`（同樣會觸發 5 題建庫前訪談）
 
+### 每週自動體檢排程（Weekly Lint）
+建議為你的知識庫設定**每週一次**的自動體檢排程：
+
+- **Claude Code**：在工作區內使用 `/schedule` 建立每週一次的排程任務（例如每周一早上），指令內容填寫：
+  ```text
+  執行 /wiki:lint，檢查 wiki/ 的斷裂連結、孤島頁面、過時內容與 _index.md 同步狀態，輸出精簡體檢報告待我確認，並於 log.md 記錄本次巡檢。
+  ```
+- **OpenBot（Routine 排程）**：在 OpenBot Agent 設定的 **Routines** 新增一個 **Weekly** 任務，填入相同提示詞即可每週自動巡檢。
+
 ## 作者與致謝
 
 - 維護團隊：[delicclub.ai](https://delicclub.ai)
