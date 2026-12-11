@@ -61,13 +61,19 @@ cp -r llm-wiki-skill/claude-plugin/skills/wiki-manager ~/.claude/skills/
 
 - 直接連結：https://openbot.run/agents/Hyl8fA_6asmCB5RofNzB6A
 
-## 使用方式
+## 使用方式（起始指令說明）
 
-在 Claude Code 中直接輸入：
-- `/wiki:init` 或 `「幫我建立一個新的 LLM Wiki」`（會先進行 5 題建庫前訪談）
-- `/wiki:ingest <檔案或網址>`
-- `/wiki:lint`
-- `「幫我查一下 Wiki 裡面關於 <主題> 的資料」`
+### 透過 Plugin Marketplace 安裝（有完整斜線指令）
+安裝完成後建議重開一個 Claude Code session，輸入 `/wiki:` 即可看到以下指令：
+
+- **`/wiki:init`（起始指令）**：啟動 **Phase 0 建庫前 5 題訪談**，確認你的用途、Obsidian 習慣與目錄位置後再初始化 `raw/`、`wiki/`、`_index.md`、`log.md` 與 `schema.md`。
+- **`/wiki:ingest <檔案或網址>`**：將 `raw/` 內的新資料編譯整理並寫入 `wiki/`。
+- **`/wiki:lint`**：檢查斷裂連結、孤島頁面、過時內容與索引同步。
+- **直接提問**：輸入 `「幫我查一下 Wiki 裡面關於 <主題> 的資料」` 即可優先查閱 `_index.md` 並附帶引用回答。
+
+### 僅手動複製 `wiki-manager` 資料夾（無 `/wiki:*` 前綴指令）
+若你只複製了 `claude-plugin/skills/wiki-manager` 到 `~/.claude/skills/`（未安裝整個 Plugin），請直接輸入 `/wiki-manager` 或用自然語言說：
+- `「幫我建立一個新的 LLM Wiki」`（同樣會觸發 5 題建庫前訪談）
 
 ## 作者與致謝
 
