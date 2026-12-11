@@ -1,0 +1,21 @@
+{
+  "name": "wiki",
+  "description": "LLM-compiled knowledge base manager with pre-setup interview, Hub/local .wiki/ resolution, derived _index.md protocol, dual-linking, ingestion, querying, and linting.",
+  "version": "1.0.0",
+  "author": {
+    "name": "delicclub-ship-it"
+  },
+  "license": "MIT",
+  "keywords": [
+    "wiki",
+    "knowledge-base",
+    "llm",
+    "markdown",
+    "obsidian",
+    "karpathy",
+    "research",
+    "claude-code",
+    "schema",
+    "lint"
+  ]
+}

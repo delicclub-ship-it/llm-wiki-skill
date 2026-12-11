@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "llm-wiki-skill",
+  "version": "1.0.0",
+  "description": "Claude Code plugin and skill for building and maintaining persistent, LLM-compiled Markdown knowledge bases following the nvk/llm-wiki architecture.",
+  "owner": {
+    "name": "delicclub-ship-it"
+  },
+  "plugins": [
+    {
+      "name": "wiki",
+      "description": "LLM-compiled knowledge base manager with pre-setup interview, Hub/local .wiki/ resolution, derived _index.md protocol, dual-linking, ingestion, querying, and linting.",
+      "version": "1.0.0",
+      "author": {
+        "name": "delicclub-ship-it"
+      },
+      "source": "./claude-plugin",
+      "category": "productivity"
+    }
+  ]
+}
