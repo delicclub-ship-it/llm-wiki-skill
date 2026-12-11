@@ -2,6 +2,9 @@
 
 專為 **Claude Code** 設計的 **LLM Wiki** 外掛與技能包，參照 [nvk/llm-wiki](https://github.com/nvk/llm-wiki) 架構與 [LLM Wiki](https://llm-wiki.net/) 理念，讓 AI 代理幫你建立並持續維護結構化、可互連的 Markdown 知識庫（而非每次重新檢索的無狀態 RAG）。
 
+- **官方網站**：[delicclub.ai](https://delicclub.ai)
+- **OpenBot LLM Wiki 助手**：[OpenBot Marketplace（一鍵安裝）](https://openbot.run/agents/Hyl8fA_6asmCB5RofNzB6A)
+
 ## 專案架構
 
 ```text
@@ -49,6 +52,10 @@ cp -r llm-wiki-skill/claude-plugin/skills/wiki-manager ~/.claude/skills/
 
 如果只想在單一專案內使用，將 `claude-plugin/skills/wiki-manager` 複製到該專案的 `.claude/skills/wiki-manager` 即可。
 
+### 方式三：直接於 OpenBot 安裝（免設定）
+如果你使用 **OpenBot** 桌面端或自託管工作區，可直接從 Marketplace 安裝我們做好的 **LLM Wiki 助手**：
+- https://openbot.run/agents/Hyl8fA_6asmCB5RofNzB6A
+
 ## 使用方式
 
 在 Claude Code 中直接輸入：
@@ -57,9 +64,10 @@ cp -r llm-wiki-skill/claude-plugin/skills/wiki-manager ~/.claude/skills/
 - `/wiki:lint`
 - `「幫我查一下 Wiki 裡面關於 <主題> 的資料」`
 
-## 致謝
+## 作者與致謝
 
-架構與核心設計參考自 [nvk/llm-wiki](https://github.com/nvk/llm-wiki) 與 Andrej Karpathy 的 LLM Wiki 概念。
+- 維護團隊：[delicclub.ai](https://delicclub.ai)
+- 架構與核心設計參考自 [nvk/llm-wiki](https://github.com/nvk/llm-wiki) 與 Andrej Karpathy 的 LLM Wiki 概念。
 
 ## 授權條款
 

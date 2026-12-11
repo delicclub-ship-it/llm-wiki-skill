@@ -3,8 +3,10 @@
   "description": "LLM 編譯式知識庫管家：支援建庫前訪談、Hub 與本地 .wiki/ 路徑解析、衍生索引 _index.md 協議、Obsidian 雙重連結、資料入庫、查詢與體檢。",
   "version": "1.0.0",
   "author": {
-    "name": "delicclub-ship-it"
+    "name": "delicclub-ship-it",
+    "url": "https://delicclub.ai"
   },
+  "homepage": "https://delicclub.ai",
   "license": "MIT",
   "keywords": [
     "wiki",

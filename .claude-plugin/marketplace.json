@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "description": "專為 Claude Code 設計的 LLM Wiki 外掛與技能包，參照 nvk/llm-wiki 架構建立並維護可持續累積的 Markdown 知識庫。",
   "owner": {
-    "name": "delicclub-ship-it"
+    "name": "delicclub-ship-it",
+    "url": "https://delicclub.ai"
   },
   "plugins": [
     {
@@ -12,7 +13,8 @@
       "description": "LLM 編譯式知識庫管家：支援建庫前訪談、Hub 與本地 .wiki/ 路徑解析、衍生索引 _index.md 協議、Obsidian 雙重連結、資料入庫、查詢與體檢。",
       "version": "1.0.0",
       "author": {
-        "name": "delicclub-ship-it"
+        "name": "delicclub-ship-it",
+        "url": "https://delicclub.ai"
       },
       "source": "./claude-plugin",
       "category": "productivity"
